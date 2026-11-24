@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Sándwich">
+  <rect width="400" height="300" fill="#f3e9de"/>
+  <ellipse cx="200" cy="250" rx="150" ry="14" fill="#e2d2c0"/>
+  <path d="M70 230 Q70 205 100 205 L300 205 Q330 205 330 230 Q330 245 310 245 L90 245 Q70 245 70 230 Z" fill="#c98b4a"/>
+  <path d="M75 205 L325 205 L318 190 L82 190 Z" fill="#f2c14e"/>
+  <rect x="80" y="172" width="240" height="20" rx="8" fill="#d9695f"/>
+  <path d="M72 172 Q95 152 118 170 Q140 150 162 170 Q185 150 208 170 Q230 150 252 170 Q275 150 298 170 Q318 154 330 172 Z" fill="#6aa84f"/>
+  <path d="M70 160 Q70 95 200 90 Q330 95 330 160 Q330 168 320 168 L80 168 Q70 168 70 160 Z" fill="#c98b4a"/>
+  <path d="M95 150 Q100 108 200 104 Q300 108 305 150" fill="none" stroke="#e0a868" stroke-width="6" stroke-linecap="round"/>
+  <ellipse cx="150" cy="125" rx="5" ry="3" fill="#f3e9de"/>
+  <ellipse cx="200" cy="115" rx="5" ry="3" fill="#f3e9de"/>
+  <ellipse cx="250" cy="125" rx="5" ry="3" fill="#f3e9de"/>
+  <ellipse cx="180" cy="140" rx="5" ry="3" fill="#f3e9de"/>
+  <ellipse cx="225" cy="140" rx="5" ry="3" fill="#f3e9de"/>
+</svg>

@@ -50,5 +50,20 @@ window.PRODUCTS = [
     description: "Molino de muelas cónicas con molienda ajustable.",
     price: 280,
     image: "assets/productos/molino.svg"
+  },
+  {
+    id: "sandwich-pollo-pesto",
+    name: "Sándwich de pollo al pesto",
+    description: "Pan ciabatta, pollo a la plancha, pesto, tomate y mozzarella.",
+    price: 45,
+    image: "assets/productos/sandwich.svg",
+    badge: "Nuevo"
+  },
+  {
+    id: "sandwich-jamon-queso",
+    name: "Sándwich de jamón y queso",
+    description: "Pan de masa madre tostado con jamón de pavo y queso suizo.",
+    price: 38,
+    image: "assets/productos/sandwich.svg"
   }
 ];
