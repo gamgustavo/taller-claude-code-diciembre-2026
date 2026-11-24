@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Bolsa de café">
+  <rect width="400" height="300" fill="#f3e9de"/>
+  <path d="M140 60 L260 60 L280 250 L120 250 Z" fill="#8b5a2b"/>
+  <rect x="140" y="50" width="120" height="22" rx="4" fill="#6b421d"/>
+  <rect x="150" y="120" width="100" height="70" rx="8" fill="#224099"/>
+  <text x="200" y="152" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">ITZ</text>
+  <text x="200" y="176" font-family="Arial, sans-serif" font-size="16" fill="#ffffff" text-anchor="middle">data</text>
+  <ellipse cx="320" cy="240" rx="14" ry="9" fill="#5a3615"/>
+  <ellipse cx="85" cy="230" rx="12" ry="8" fill="#5a3615"/>
+</svg>

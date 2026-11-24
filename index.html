@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Café ITZDATA</title>
+  <meta name="description" content="Café de especialidad guatemalteco. Landing de práctica del taller de Claude Code.">
+  <link rel="icon" type="image/png" href="assets/logo-itzdata.png">
+
+  <!-- Fuentes: si cambias una fuente en styles/tokens.css, cambia también este enlace. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;700&family=Inter:wght@400;600&display=swap">
+
+  <link rel="stylesheet" href="styles/tokens.css">
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#">
+        <img src="assets/logo-itzdata.png" alt="Logo de ITZDATA" width="44" height="44">
+        <span>Café ITZDATA</span>
+      </a>
+      <nav class="nav" aria-label="Principal">
+        <a href="#productos">Productos</a>
+        <a href="#beneficios">Beneficios</a>
+        <a href="#testimonios">Testimonios</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- El orden de estas secciones lo define data/layout.js -->
+  <main id="secciones">
+    <section id="hero" data-section="hero" class="hero">
+      <div class="container hero-inner">
+        <p class="eyebrow">Café de altura de Guatemala</p>
+        <h1>Datos precisos, café perfecto.</h1>
+        <p class="lead">Granos seleccionados de Antigua, Huehuetenango y Atitlán, tostados cada semana
+          y entregados en tu oficina.</p>
+        <a class="btn btn-primary" href="#productos">Ver productos</a>
+      </div>
+    </section>
+
+    <section id="productos" data-section="productos" class="section">
+      <div class="container">
+        <h2>Nuestros productos</h2>
+        <div class="carousel" aria-roledescription="carrusel" aria-label="Productos">
+          <button class="carousel-btn prev" type="button" aria-label="Anterior">&#8249;</button>
+          <div class="carousel-track" id="carousel-track"></div>
+          <button class="carousel-btn next" type="button" aria-label="Siguiente">&#8250;</button>
+        </div>
+        <div class="carousel-dots" id="carousel-dots"></div>
+      </div>
+    </section>
+
+    <section id="beneficios" data-section="beneficios" class="section section-alt">
+      <div class="container">
+        <h2>Por qué Café ITZDATA</h2>
+        <div class="benefits">
+          <article class="benefit">
+            <h3>Origen trazable</h3>
+            <p>Cada bolsa indica finca, altura y fecha de tueste.</p>
+          </article>
+          <article class="benefit">
+            <h3>Tueste semanal</h3>
+            <p>Tostamos en lotes pequeños para que llegue fresco.</p>
+          </article>
+          <article class="benefit">
+            <h3>Suscripción para equipos</h3>
+            <p>Planes mensuales para oficinas, con entrega incluida.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="testimonios" data-section="testimonios" class="section">
+      <div class="container">
+        <h2>Lo que dicen nuestros clientes</h2>
+        <div class="testimonials">
+          <blockquote class="testimonial">
+            <p>"El mejor café para las reuniones de los lunes."</p>
+            <cite>Equipo de Datos, Ciudad de Guatemala</cite>
+          </blockquote>
+          <blockquote class="testimonial">
+            <p>"La suscripción nos ahorró tiempo y el café es excelente."</p>
+            <cite>Oficina Cayalá</cite>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Café ITZDATA. Sitio de práctica del taller "Claude Code en Equipo: del Prompt al Pull Request".</p>
+    </div>
+  </footer>
+
+  <!-- Scripts clásicos (no módulos) para que la página funcione abriendo index.html con doble clic. -->
+  <script src="data/products.js"></script>
+  <script src="data/layout.js"></script>
+  <script src="scripts/carousel.js"></script>
+  <script src="scripts/main.js"></script>
+</body>
+</html>

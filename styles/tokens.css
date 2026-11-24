@@ -1,0 +1,39 @@
+/*
+ * Tokens de diseño de Café ITZDATA.
+ * ESTE es el único archivo donde se definen colores, fuentes, radios y espaciados.
+ * El resto del CSS usa estas variables con var(--nombre).
+ * Para cambiar el aspecto de la página, cambia aquí el valor del token.
+ */
+:root {
+  /* Colores de marca (azul del logo ITZDATA) */
+  --color-primary: #224099;
+  --color-primary-dark: #182e6e;
+  --color-on-primary: #ffffff;
+
+  /* Acento café */
+  --color-accent: #8b5a2b;
+  --color-accent-light: #f3e9de;
+
+  /* Neutros */
+  --color-bg: #ffffff;
+  --color-bg-alt: #f5f6fa;
+  --color-text: #1d2333;
+  --color-text-muted: #5b6275;
+  --color-border: #dfe3ee;
+
+  /* Tipografía (si cambias la fuente, actualiza también el enlace de Google Fonts en index.html) */
+  --font-heading: "Poppins", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, sans-serif;
+  --font-size-base: 1rem;
+  --font-size-h1: clamp(2rem, 5vw, 3.25rem);
+  --font-size-h2: clamp(1.5rem, 3.5vw, 2.25rem);
+
+  /* Formas y espacios */
+  --radius: 12px;
+  --radius-pill: 999px;
+  --space-s: 0.5rem;
+  --space-m: 1rem;
+  --space-l: 2rem;
+  --space-xl: 4rem;
+  --shadow: 0 6px 20px rgba(29, 35, 51, 0.08);
+}

@@ -1,0 +1,16 @@
+# Configuración de AWS Amplify Hosting.
+# El sitio es estático: no hay compilación, solo se copian a dist/ los archivos públicos
+# (así no se publican .claude/, docs/ ni CLAUDE.md).
+version: 1
+frontend:
+  phases:
+    build:
+      commands:
+        - mkdir -p dist
+        - cp -r index.html styles scripts data assets dist/
+  artifacts:
+    baseDirectory: dist
+    files:
+      - '**/*'
+  cache:
+    paths: []

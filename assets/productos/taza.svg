@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Taza">
+  <rect width="400" height="300" fill="#f3e9de"/>
+  <path d="M120 100 L260 100 L245 240 Q240 255 225 255 L155 255 Q140 255 135 240 Z" fill="#224099"/>
+  <path d="M258 125 Q310 125 305 170 Q300 210 250 205" fill="none" stroke="#224099" stroke-width="16"/>
+  <ellipse cx="190" cy="100" rx="70" ry="12" fill="#5a3615"/>
+  <text x="190" y="190" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#ffffff" text-anchor="middle">ITZ</text>
+  <path d="M170 80 Q160 60 175 40 M200 80 Q190 60 205 40" fill="none" stroke="#b59b82" stroke-width="5" stroke-linecap="round"/>
+</svg>

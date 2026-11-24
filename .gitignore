@@ -1,0 +1,14 @@
+# Archivos personales de cada participante (no se suben)
+*.local.*
+CLAUDE.local.md
+.claude/settings.local.json
+!*.example
+
+# Secretos
+.env
+.env.*
+
+# Sistema y build
+.DS_Store
+Thumbs.db
+dist/

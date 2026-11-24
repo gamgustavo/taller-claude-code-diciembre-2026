@@ -1,0 +1,7 @@
+# Ejemplo de CLAUDE.local.md (instrucciones personales)
+
+Copia este archivo como `CLAUDE.local.md` para añadir preferencias que solo aplican a ti.
+Git lo ignora: no se sube al repo ni afecta al resto del equipo.
+
+- Explícame los cambios con más detalle técnico: soy desarrollador.
+- Cuando cambies un color, muéstrame también su código RGB.
