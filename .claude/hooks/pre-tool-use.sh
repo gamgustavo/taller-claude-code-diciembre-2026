@@ -43,7 +43,7 @@ if [ "$HERRAMIENTA" = "Bash" ]; then
 fi
 
 # Edit / Write / MultiEdit: protege archivos de infraestructura.
-RUTA=$(campo file_path | tr '\\' '/')
+RUTA=$(campo file_path | tr -s '\\' '/')
 case "$RUTA" in
   *amplify.yml|*/.github/*|*/.claude/hooks/*|*/.claude/settings.json|*.env|*.env.*)
     bloquear "el archivo '$RUTA' está protegido (infraestructura del taller). Pide ayuda al facilitador."

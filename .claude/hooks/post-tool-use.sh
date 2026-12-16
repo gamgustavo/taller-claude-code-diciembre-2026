@@ -7,7 +7,7 @@ ENTRADA=$(cat)
 RAIZ="${CLAUDE_PROJECT_DIR:-.}"
 
 RUTA=$(printf '%s' "$ENTRADA" | grep -o '"file_path"[[:space:]]*:[[:space:]]*"[^"]*"' | head -n 1 \
-  | sed -E 's/"file_path"[[:space:]]*:[[:space:]]*"([^"]*)"/\1/' | tr '\\' '/')
+  | sed -E 's/"file_path"[[:space:]]*:[[:space:]]*"([^"]*)"/\1/' | tr -s '\\' '/')
 
 [ -z "$RUTA" ] && exit 0
 [ -f "$RUTA" ] || exit 0

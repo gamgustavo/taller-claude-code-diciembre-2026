@@ -1,0 +1,2 @@
+# Los scripts usan finales de línea LF en todos los sistemas (Windows, macOS y Linux).
+*.sh text eol=lf
