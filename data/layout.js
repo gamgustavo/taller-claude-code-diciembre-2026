@@ -4,4 +4,4 @@
  * Para mover una sección, cambia su posición en esta lista.
  * Si quitas un valor, esa sección deja de mostrarse.
  */
-window.LAYOUT = ["hero", "productos", "beneficios", "testimonios"];
+window.LAYOUT = ["hero", "testimonios", "productos", "beneficios"];
