@@ -37,8 +37,12 @@ cambios pequeños (colores, fuentes, productos, orden de secciones) que terminan
 2. Productos: solo en `data/products.js`; orden de secciones: solo en `data/layout.js`
    (skills `gestionar-productos` y `reordenar-secciones`).
 3. Nada de `fetch()`, módulos ES ni dependencias de npm: la página debe funcionar con doble clic.
-4. Git: trabaja en una rama `taller/<nombre>`. Nunca hagas push a `main` ni `--force`.
-   El cambio llega a `main` mediante un Pull Request desde el fork del participante.
+4. Git: cada cambio va en una rama `feature/<descripcion>` creada desde `main` actualizado
+   (`/nueva-tarea`). Nunca hagas commit ni push en `main`, ni `--force`. Antes de subir una rama
+   `feature/`, trae lo último de `main` (`git merge origin/main`). El cambio llega a `main` con un
+   Pull Request que aprueba otra persona del equipo (`/entregar` y `/revisar-pr`). Un hook y las
+   reglas de GitHub lo comprueban. Los participantes del taller usan `taller/<nombre>` desde su fork,
+   no usan `/nueva-tarea` ni mezclan `main`: entregan con `/entregar` y el facilitador une con `/aceptar-pr`.
 5. Mensajes de commit en español, cortos y en imperativo ("Cambia el color primario a verde").
 6. No edites `amplify.yml`, `.github/` ni `.claude/hooks/` (están protegidos por un hook).
 
@@ -48,5 +52,7 @@ cambios pequeños (colores, fuentes, productos, orden de secciones) que terminan
 - `cambiar-estilo`: colores y fuentes.
 - `gestionar-productos`: añadir, quitar, editar u ordenar productos.
 - `reordenar-secciones`: mover o esconder secciones.
-- `/entregar`: revisa el cambio, hace commit y push al fork y da el enlace del Pull Request.
+- `/nueva-tarea`: actualiza `main` y crea la rama `feature/<descripcion>`.
+- `/entregar`: revisa el cambio, lo pone al día con `main`, hace commit y push y abre el Pull Request.
+- `/revisar-pr`: revisa el PR de un compañero, lo aprueba o pide cambios y lo une a `main`.
 - `/aceptar-pr`: solo para el facilitador.

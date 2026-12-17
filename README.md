@@ -17,7 +17,7 @@ flujos de trabajo.
 ## Ver la página
 
 - En tu máquina: abre `index.html` con doble clic.
-- Publicada: la rama `main` se despliega automáticamente con AWS Amplify (URL pendiente).
+- Publicada: <https://main.d16cofpsevwvwo.amplifyapp.com> (AWS Amplify despliega la rama `main` automáticamente en cada merge).
 
 ## Contenido
 
