@@ -30,6 +30,14 @@ window.PRODUCTS = [
     image: "assets/productos/bolsa-cafe.svg"
   },
   {
+    id: "cafe-coban",
+    name: "Café Cobán",
+    description: "Notas florales y dulzor suave. Tueste medio. 340 g.",
+    price: 98,
+    image: "assets/productos/bolsa-cafe.svg",
+    badge: "Nuevo"
+  },
+  {
     id: "taza-itzdata",
     name: "Taza ITZDATA",
     description: "Taza de cerámica de 350 ml con el logo de ITZDATA.",
