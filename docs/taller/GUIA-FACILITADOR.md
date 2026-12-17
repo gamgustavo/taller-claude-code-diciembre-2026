@@ -2,9 +2,13 @@
 
 ## Preparación (antes del taller)
 
-- [ ] Conectar el repo a AWS Amplify Hosting (rama `main`; usa `amplify.yml`, sin build real).
-- [ ] Anotar la URL pública de `main` y añadirla al `README.md`.
-- [ ] Rulesets de `main`: Pull Request obligatorio, sin force-push ni borrado; el facilitador como bypass.
+- [x] Conectar el repo a AWS Amplify Hosting (rama `main`; usa `amplify.yml`, sin build real). App `d16cofpsevwvwo`, región us-east-2, build Standard.
+- [x] URL pública de `main`: <https://main.d16cofpsevwvwo.amplifyapp.com>
+- [ ] Rulesets de `main`: Pull Request obligatorio con 1 aprobación, rama al día antes de unir, sin
+      force-push ni borrado; el facilitador como bypass. Las aprobaciones de participantes externos
+      no cuentan para el ruleset: el facilitador une esos PR desde la web de GitHub (bypass), porque
+      `gh pr merge --admin` está prohibido por el hook. Referencia visual de la estructura de
+      `.claude/`: `docs/taller/img/estructura-inicial-claude-code.jpg`.
 - [ ] Crear 4-6 issues de ejercicio para el bloque 3 (ver "Issues sugeridos").
 - [ ] Enviar `docs/taller/REQUISITOS.md` a los participantes con una semana de antelación.
 - [ ] Ensayo completo con 2-3 personas (al menos una con Windows) desde un fork.
