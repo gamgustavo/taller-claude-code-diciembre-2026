@@ -28,7 +28,13 @@ No necesitas Node, npm ni la CLI `gh`, y no hace falta que te invitemos al repos
    <https://github.com/itzdata/taller-claude-code-diciembre-2026/fork> y pulsa "Create fork".
 2. En la app de Claude Code, abre (clona) tu fork:
    `https://github.com/<tu-usuario>/taller-claude-code-diciembre-2026`.
-3. Escribe **Hola**. Claude revisará tu entorno y te dirá si falta algo.
+3. Escribe **Hola**. Claude revisará tu entorno y te ayudará a instalar o configurar lo que falte.
+   Para repetir solo la revisión, escribe **Revisa mi entorno**.
+
+**Si todavía no tienes Git**, no podrás clonar el repo. Abre Claude Code en una carpeta vacía y pega:
+
+> Revisa si tengo Git instalado y configurado con mi nombre y correo. Si falta algo, explícame qué es
+> y ayúdame a instalarlo paso a paso. Pídeme permiso antes de instalar o cambiar algo.
 
 ## Una nota sobre el taller
 

@@ -37,7 +37,7 @@
 | `settings.json` | Permisos, hooks, statusline, estilo | Reglas que aplica el programa, no el modelo |
 | `hooks/` | 4 scripts bash | Se registran en `settings.json` por evento; el nombre del archivo no importa |
 | `commands/` | `/entregar` | Atajos de flujo de trabajo; hoy se pueden escribir también como skills |
-| `skills/` | `taller`, `cambiar-estilo`, `gestionar-productos`, `reordenar-secciones`, `aceptar-pr` | Conocimiento que Claude carga cuando lo necesita |
+| `skills/` | `taller`, `preparar-entorno`, `cambiar-estilo`, `gestionar-productos`, `reordenar-secciones`, `aceptar-pr` | Conocimiento que Claude carga cuando lo necesita |
 | `agents/` | `code-reviewer`, `accesibilidad` | Subagentes con contexto aislado y herramientas limitadas |
 | `output-styles/` | `Instructor` | Cambia cómo responde Claude |
 | `rules/` | `estilos.md`, `datos.md` | Reglas que solo aplican a ciertas rutas |

@@ -48,7 +48,8 @@ cambios pequeños (colores, fuentes, productos, orden de secciones) que terminan
 
 ## Skills y comandos disponibles
 
-- `taller`: bienvenida, revisión del entorno y guía de ejercicios.
+- `taller`: bienvenida y guía de ejercicios.
+- `preparar-entorno`: revisa Git, GitHub y los hooks, y ayuda a instalar o configurar lo que falte.
 - `cambiar-estilo`: colores y fuentes.
 - `gestionar-productos`: añadir, quitar, editar u ordenar productos.
 - `reordenar-secciones`: mover o esconder secciones.
