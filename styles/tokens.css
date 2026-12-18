@@ -5,9 +5,9 @@
  * Para cambiar el aspecto de la página, cambia aquí el valor del token.
  */
 :root {
-  /* Colores de marca (azul del logo ITZDATA) */
-  --color-primary: #224099;
-  --color-primary-dark: #182e6e;
+  /* Colores de marca (verde) */
+  --color-primary: #2e7d32;
+  --color-primary-dark: #1b5e20;
   --color-on-primary: #ffffff;
 
   /* Acento café */
